@@ -8,6 +8,6 @@ public class WrinklingForehead extends StudentDecorator{
 
     @Override
     public String getAbilities() {
-        return student.getAbilities() + ", Сбръчкване на челото";
+        return student.getAbilities() + ", който използва збръчкване на челото";
     }
 }

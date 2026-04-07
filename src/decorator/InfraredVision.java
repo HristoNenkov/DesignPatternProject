@@ -8,6 +8,6 @@ public class InfraredVision extends StudentDecorator{
 
     @Override
     public String getAbilities() {
-        return student.getAbilities() + ", Инфрачервено зрение";
+        return student.getAbilities() + ", който използва инфрачервено зрение";
     }
 }

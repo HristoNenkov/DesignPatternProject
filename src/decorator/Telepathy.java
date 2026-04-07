@@ -8,6 +8,6 @@ public class Telepathy extends StudentDecorator{
 
     @Override
     public String getAbilities() {
-        return student.getAbilities() + ", Телепатия";
+        return student.getAbilities() + ", който изпозваше телепатия";
     }
 }

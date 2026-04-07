@@ -15,7 +15,7 @@ public class Main {
 
         Student s1 = new Telepathy(new BasicStudent("Зубрач"));
         Student s2 = new InfraredVision(new BasicStudent("Тарикат"));
-        Student s3 = new WrinklingForehead(new Telepathy(new BasicStudent("Калитко")));
+        Student s3 = new WrinklingForehead(new BasicStudent("Калитко"));
         Student s4 = new Telepathy(new BasicStudent("Тарикат"));
 
         s1.assignTask(TaskFactory.createTask(s1.getType()));

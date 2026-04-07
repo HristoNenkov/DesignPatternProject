@@ -5,6 +5,6 @@ public class EasyTask implements Task{
 
     @Override
     public String getDescription() {
-        return "Лесена задача!";
+        return "лесена задача";
     }
 }
